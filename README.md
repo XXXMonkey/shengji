@@ -6,7 +6,6 @@
 
 - GitHub 公开仓库：<https://github.com/XXXMonkey/shengji>
 - 在线试玩（GitHub Pages）：<https://xxxmonkey.github.io/shengji/>
-- 姊妹项目（掼蛋）：<https://github.com/XXXMonkey/guandan>
 
 ## 打开方式
 
