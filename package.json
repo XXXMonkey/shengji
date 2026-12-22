@@ -1,0 +1,16 @@
+{
+  "name": "shengji-single-file",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "淮上牌局：单文件离线双升（两副牌四人、三家 AI、可选规则、合成音乐与音效）",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XXXMonkey/shengji.git"
+  },
+  "homepage": "https://xxxmonkey.github.io/shengji/",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/logic.test.cjs tests/audio.test.cjs"
+  }
+}
