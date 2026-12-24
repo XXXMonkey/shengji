@@ -7,6 +7,12 @@
 - GitHub 公开仓库：<https://github.com/XXXMonkey/shengji>
 - 在线试玩（GitHub Pages）：<https://xxxmonkey.github.io/shengji/>
 
+## 预览
+
+![桌面牌局](https://xxxmonkey.github.io/shengji/docs/assets/2026-12-22-shengji-play.png)
+
+![手机牌局](https://xxxmonkey.github.io/shengji/docs/assets/2026-12-22-shengji-play-mobile.png)
+
 ## 打开方式
 
 - Windows：双击 `shengji.html`，推荐 Chrome / Edge。
